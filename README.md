@@ -49,10 +49,10 @@ Data sourced from the **Olist Brazilian E-commerce dataset**, including:
 ---
 
 ## Insights 
-**Exceptional Funnel Efficiency**: Out of 99,441 orders placed, 97,585 (98.13%) were shipped and 96,478 (97.02%) successfully delivered, showcasing an exceptionally smooth fulfilment pipeline.
-**Low Cancellation Rate**: Only 1.24% of total orders were cancelled or marked unavailable — far below typical industry benchmarks (3–5%) — indicating strong inventory control and accurate product listings.
-**Reliable Delivery Operations**: The minimal 1% gap between shipped and delivered orders suggests high logistical reliability and customer satisfaction across the order lifecycle.
-**Business Implication**: With operational efficiency already optimised, future improvements should focus on retention and re-engagement through cohort-based loyalty programs and personalised campaigns.
+-**Exceptional Funnel Efficiency**: Out of 99,441 orders placed, 97,585 (98.13%) were shipped and 96,478 (97.02%) successfully delivered, showcasing an exceptionally smooth fulfilment pipeline.
+-**Low Cancellation Rate**: Only 1.24% of total orders were cancelled or marked unavailable — far below typical industry benchmarks (3–5%) — indicating strong inventory control and accurate product listings.
+-**Reliable Delivery Operations**: The minimal 1% gap between shipped and delivered orders suggests high logistical reliability and customer satisfaction across the order lifecycle.
+-**Business Implication**: With operational efficiency already optimised, future improvements should focus on retention and re-engagement through cohort-based loyalty programs and personalised campaigns.
 
 ---
 
